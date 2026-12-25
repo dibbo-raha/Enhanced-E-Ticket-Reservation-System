@@ -23,7 +23,7 @@ $title='Join as a service provider';
 <?= $mode==='login'?'Log in to your account':'Create your account' ?>
 </h2>
 <?php
- if($error): 
+if($error): 
 ?>
 <p class="notice error" role="alert">
 <?= e($error) ?>
